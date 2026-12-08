@@ -1,4 +1,4 @@
-# Site web de Golobo (GitHub Pages)
+# Site web de Marbhole Duel (GitHub Pages)
 
 Publié depuis un dépôt **public** séparé (`pmancaux/flicko-site`), car le dépôt du jeu est privé.
 - `index.html` : page d'accueil du jeu
